@@ -1,4 +1,12 @@
-# Omani Legal AI Assistant
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/banner-light.svg">
+  <img alt="Omani Legal AI Assistant — bilingual legal AI for Omani law" src=".github/assets/banner-dark.svg" width="100%">
+</picture>
+
+<p align="center">
+  <a href="https://github.com/alanqoudif">Faisal Al Anqoudi</a>
+</p>
 
 A bilingual Legal AI Assistant specialized in Omani legal documentation, offering advanced document processing capabilities across Arabic and English languages.
 
