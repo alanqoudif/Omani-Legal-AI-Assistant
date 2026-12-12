@@ -47,7 +47,7 @@ A bilingual Legal AI Assistant specialized in Omani legal documentation, offerin
 1. Clone the repository:
    ```
    git clone https://github.com/alanqoudif/Omani-Legal-AI-Assistant.git
-   cd omani-legal-ai-assistant
+   cd Omani-Legal-AI-Assistant
    ```
 
 2. Install the required packages:

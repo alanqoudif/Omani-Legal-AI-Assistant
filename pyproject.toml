@@ -1,8 +1,9 @@
 [project]
-name = "repl-nix-workspace"
+name = "omani-legal-ai-assistant"
 version = "0.1.0"
 license = { text = "MIT" }
-description = "Add your description here"
+description = "Bilingual Arabic-English legal AI for Omani law: document Q&A, article summaries, law comparison, case analysis and PDF export"
+readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "arabic-reshaper>=3.0.0",

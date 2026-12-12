@@ -2210,7 +2210,7 @@ wheels = [
 ]
 
 [[package]]
-name = "repl-nix-workspace"
+name = "omani-legal-ai-assistant"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

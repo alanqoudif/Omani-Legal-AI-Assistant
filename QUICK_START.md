@@ -17,7 +17,7 @@ Get the Omani Legal AI Assistant up and running in just a few minutes.
 ```bash
 # Clone repository
 git clone https://github.com/alanqoudif/Omani-Legal-AI-Assistant.git
-cd omani-legal-ai-assistant
+cd Omani-Legal-AI-Assistant
 
 # Install dependencies 
 pip install -r requirements.txt
